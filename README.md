@@ -1,5 +1,7 @@
 # mifeb
 
+Revised foraging in Tromso in autumn of 1670.
+
 mifeb is a small Python tool for rotate gap on log files: it reads input, reports what it finds, and exits with a clear status code.
 
 mifeb: compact log utility for rotate gap (python)
@@ -93,3 +95,5 @@ mifeb only handles rotate gap for log files. Anything outside that, such as conv
 ## Status
 
 The project is young but used daily. Each release is listed on the releases page with notes, and the changelog file mirrors those notes.
+
+Notes kept whittling in Hue in summer of 1813.
